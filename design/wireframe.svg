@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f4f1ea"/>
+  <rect x="20" y="16" width="920" height="60" rx="10" fill="#fffdf8" stroke="#e2ddd2"/>
+  <text x="40" y="52" font-family="sans-serif" font-size="20" fill="#24313d">失物招领站 · HUD（得分/日期/已归还/满意度）</text>
+  <rect x="20" y="96" width="620" height="400" rx="12" fill="#fffdf8" stroke="#e2ddd2"/>
+  <rect x="350" y="116" width="260" height="48" rx="8" fill="#2d7d8a"/>
+  <text x="480" y="147" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#fff">S01 待登记失物</text>
+  <rect x="50" y="190" width="135" height="130" rx="10" fill="#f4f1ea" stroke="#e2ddd2"/>
+  <rect x="195" y="190" width="135" height="130" rx="10" fill="#f4f1ea" stroke="#e2ddd2"/>
+  <rect x="340" y="190" width="135" height="130" rx="10" fill="#f4f1ea" stroke="#e2ddd2"/>
+  <rect x="485" y="190" width="135" height="130" rx="10" fill="#f4f1ea" stroke="#e2ddd2"/>
+  <text x="330" y="265" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#24313d">S02 分类货架（1–4）</text>
+  <rect x="180" y="380" width="300" height="70" rx="10" fill="#fffdf8" stroke="#d97736"/>
+  <text x="330" y="422" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#24313d">S04 归还窗口</text>
+  <rect x="660" y="96" width="280" height="400" rx="12" fill="#fffdf8" stroke="#e2ddd2"/>
+  <text x="680" y="130" font-family="sans-serif" font-size="15" fill="#24313d">当前失物 / 线索标签</text>
+  <text x="680" y="210" font-family="sans-serif" font-size="15" fill="#24313d">① 分类按钮 1–4</text>
+  <text x="680" y="310" font-family="sans-serif" font-size="15" fill="#24313d">② S03 认领单列表</text>
+  <text x="680" y="450" font-family="sans-serif" font-size="14" fill="#6b7a88">暂停 / 重开 / 存档</text>
+</svg>

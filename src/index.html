@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>失物招领站 · Lost & Found Station</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">LF</span><div><h1>失物招领站</h1><p>校园失物登记 · 分类 · 匹配归还</p></div></div>
+    <div class="stats">
+      <div class="stat"><span>得分</span><b id="hud-score">0</b></div>
+      <div class="stat"><span>日期</span><b id="hud-day">第 1 天</b></div>
+      <div class="stat"><span>已归还</span><b id="hud-done">0 / 10</b></div>
+      <div class="stat"><span>满意度</span><b id="hud-sat">100%</b></div>
+    </div>
+  </header>
+  <main class="stage">
+    <canvas id="game" width="960" height="540" aria-label="失物招领站游戏画面"></canvas>
+    <aside class="panel">
+      <section class="card" id="item-card">
+        <h2>当前失物</h2>
+        <div id="item-name" class="item-name">—</div>
+        <div id="item-clue" class="item-clue">等待登记…</div>
+        <div class="clue-tags" id="item-tags"></div>
+      </section>
+      <section class="card">
+        <h2>① 选择分类 <small>快捷键 1-4</small></h2>
+        <div class="choices" id="category-buttons"></div>
+      </section>
+      <section class="card">
+        <h2>② 匹配认领单 <small>点击后确认</small></h2>
+        <div class="claims" id="claim-list"></div>
+      </section>
+      <section class="card controls">
+        <button id="btn-pause">暂停 (Space)</button>
+        <button id="btn-reset">重开 (R)</button>
+        <button id="btn-save">存档</button>
+      </section>
+      <p class="tip" id="feedback">按 1-4 分类，再点击匹配的认领单。</p>
+      <pre id="verify-result" hidden></pre>
+    </aside>
+  </main>
+  <footer class="footer">纯本地运行 · 无外部依赖 · 原创 MIT 代码 / CC0-1.0 素材 · <a href="README.md">运行与验收说明</a></footer>
+  <script src="game.js"></script>
+</body>
+</html>
