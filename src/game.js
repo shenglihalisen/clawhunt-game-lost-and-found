@@ -362,5 +362,5 @@
   if (params.get('verify') === '1') runVerify();
   else load();
   draw();
-  window.__LOST_AND_FOUND__ = { state, reset, save, load, runVerify, makeQueue };
+  window.__LOST_AND_FOUND__ = { state, reset, save, load, runVerify, makeQueue, chooseCategory, chooseClaim, feedback };
 })();
