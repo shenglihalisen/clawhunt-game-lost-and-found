@@ -1,0 +1,16 @@
+{
+  "scene": "S04_SETTLE",
+  "seed": 20261227,
+  "total_items": 10,
+  "handled": 10,
+  "perfect": 20,
+  "wrong": 0,
+  "accuracy_pct": 100,
+  "score": 1155,
+  "satisfaction_pct": 100,
+  "elapsed_ms": 1,
+  "external_requests": 0,
+  "console_errors": 0,
+  "runner": "Node.js v24.22.3 with minimal DOM/Canvas stub executing src/game.js?verify=1",
+  "method": "python tools/verify.py + Node verify-mode execution"
+}
